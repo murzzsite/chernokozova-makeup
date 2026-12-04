@@ -19,7 +19,7 @@
  "@context": "https://schema.org",
  "@graph": [
   {"@type": "WebSite", "@id": "https://murzzsite.github.io/chernokozova-makeup/#website", "url": "https://murzzsite.github.io/chernokozova-makeup/", "name": "Урок макияжа для себя в Мурино", "inLanguage": "ru-RU"},
-  {"@type": "Service", "@id": "https://murzzsite.github.io/chernokozova-makeup/#lesson", "name": "Урок макияжа для себя", "description": "Индивидуальное очное занятие на 3-5 часов: как красить себя и разбираться в косметике. Не курс для визажистов.", "provider": {"@type": "Person", "name": "Таня Чернокозова", "jobTitle": "Визажист"}, "areaServed": ["Мурино", "Санкт-Петербург", "Ленинградская область"], "offers": {"@type": "Offer", "price": "15000", "priceCurrency": "RUB"}}
+  {"@type": "Service", "@id": "https://murzzsite.github.io/chernokozova-makeup/#lesson", "name": "Урок макияжа для себя", "description": "Индивидуальное очное занятие на 3-5 часов: как красить себя и разбираться в косметике. Не курс для визажистов.", "provider": {"@type": "Person", "name": "Татьяна Чернокозова", "alternateName": "TeyaAsh", "jobTitle": "Визажист", "telephone": "+7 981 738-80-07", "sameAs": ["https://vk.com/deladevchachi"]}, "areaServed": ["Мурино", "Санкт-Петербург", "Ленинградская область"], "offers": {"@type": "Offer", "price": "15000", "priceCurrency": "RUB"}}
  ]
 }</script>
 <meta name="theme-color" content="#F7F1F0">
@@ -28,9 +28,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400..700&family=Onest:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=2">
 <script src="motion.js" defer></script>
-<script src="script.js?v=1" defer></script>
+<script src="script.js?v=2" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">К содержимому</a>
@@ -38,10 +38,11 @@
 <header class="bar" id="bar">
   <a class="logo" href="#top" aria-label="Таня Чернокозова, визажист. Наверх">
     <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" class="logo__rim"/><circle cx="20" cy="20" r="12.5" class="logo__glass"/><circle cx="25" cy="15" r="3.2" class="logo__dot"/></svg>
-    <span>Таня Чернокозова<small>визажист, Мурино</small></span>
+    <span>TeyaAsh<small>визажист Таня Чернокозова</small></span>
   </a>
   <nav class="bar__nav" aria-label="Разделы">
     <a href="#not-course" data-roll>Для кого</a>
+    <a href="#works" data-roll>Работы</a>
     <a href="#build" data-roll>Ваш урок</a>
     <a href="#price" data-roll>Цена</a>
     <a href="#faq" data-roll>Вопросы</a>
@@ -64,7 +65,7 @@
       <a class="btn" href="#form" data-magnetic>Записаться на урок</a>
       <a class="btn btn--ghost" href="#build">Собрать свой урок</a>
     </div>
-    <p class="hero__who">Ведёт Таня Чернокозова, визажист.</p>
+    <p class="hero__who">Ведёт Татьяна Чернокозова: визажист со стажем 14 лет, преподавала в «Школе Красивого Бизнеса».</p>
   </div>
   <figure class="hero__mirror" aria-hidden="true">
     <div class="mirror"><img src="assets/palette.jpg" alt="" width="1400" height="933" fetchpriority="high"></div>
@@ -75,7 +76,7 @@
   <div class="swap__stage">
     <div class="swap__text">
       <h2 id="swapH">Это не курс для визажистов</h2>
-      <p class="swap__lede">Здесь не готовят к профессии. Здесь учат краситься себе: под ваше лицо, ваши привычки и ваше время по утрам.</p>
+      <p class="swap__lede">Здесь не готовят к профессии. Здесь вы учитесь краситься сами: под своё лицо, свои привычки и своё время по утрам.</p>
       <ul class="swap__got" id="got" aria-hidden="true"></ul>
     </div>
     <div class="swap__mirror">
@@ -96,18 +97,53 @@
       <h2 id="comeH">С чем приходят на урок</h2>
       <p class="come__lede">Частые причины, по которым решают один раз научиться краситься самостоятельно.</p>
       <ul class="come__list" data-stagger>
-        <li>В магазине глаза разбегаются, и покупка зависит от консультанта.</li>
-        <li>Косметичка полная, а в ход идут две-три вещи.</li>
-        <li>Тональный то темнее кожи, то заметен на лице.</li>
-        <li>Хочется собираться быстро, а макияж отнимает всё утро.</li>
-        <li>Впереди праздник или важная встреча, и страшно переборщить.</li>
-        <li>Никогда толком не красились и не понимаете, с чего начать.</li>
+        <li>Давно ловите себя на мысли, что пора что-то сделать со своим внешним видом.</li>
+        <li>Теряетесь в трендах и не знаете, что подходит именно вам.</li>
+        <li>В «Золотом Яблоке» накрывает паника, и глаза разбегаются.</li>
+        <li>Хотите выглядеть презентабельнее, в том числе для роста в карьере.</li>
+        <li>Хочется понять, что вам идёт в макияже, а что нет.</li>
+        <li>Не получаются стрелки и никак не подобрать помаду.</li>
       </ul>
     </div>
     <figure class="come__pic">
       <img src="assets/shelf.jpg" alt="Витрина с помадами, блесками и тональными средствами" width="1400" height="1400" loading="lazy">
       <figcaption>Так выглядит полка в магазине. После урока понятно, что из этого ваше.</figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="works" id="works" aria-labelledby="worksH">
+  <div class="wrap">
+    <div class="works__head">
+      <h2 id="worksH">Работы</h2>
+      <p>Профессиональные съёмки идут вперемешку с макияжем на обычных людях: так видно, что красиво бывает не только на фото.</p>
+    </div>
+    <div class="ba">
+      <figure class="ba__pair"><div class="ba__img"><img src="assets/works/ba1-before.jpg" alt="Девушка без макияжа" width="900" height="1125" loading="lazy"><span>до</span></div><div class="ba__img"><img src="assets/works/ba1-after.jpg" alt="Та же девушка с вечерним макияжем и сливовыми губами" width="900" height="1125" loading="lazy"><span>после</span></div></figure>
+      <figure class="ba__pair"><div class="ba__img"><img src="assets/works/ba2-before.jpg" alt="Девушка без макияжа" width="900" height="1125" loading="lazy"><span>до</span></div><div class="ba__img"><img src="assets/works/ba2-after.jpg" alt="Та же девушка с макияжем и красной помадой" width="900" height="1125" loading="lazy"><span>после</span></div></figure>
+    </div>
+  </div>
+  <div class="reel" tabindex="0" aria-label="Подборки работ, листаются вбок">
+    <img src="assets/works/collage-1.jpg" alt="Подборка работ: макияж на мероприятиях и съёмках" width="1280" height="904" loading="lazy">
+    <img src="assets/works/collage-2.jpg" alt="Подборка работ: образ с цветами, кокошник, чёрно-белый портрет" width="1280" height="904" loading="lazy">
+    <img src="assets/works/collage-3.jpg" alt="Подборка работ: макияж с бордовыми губами" width="1280" height="904" loading="lazy">
+    <img src="assets/works/collage-4.jpg" alt="Подборка работ: вечерние образы с красной помадой" width="1280" height="904" loading="lazy">
+    <img src="assets/works/collage-5.jpg" alt="Подборка работ: творческие и фэшн-образы" width="1280" height="904" loading="lazy">
+    <img src="assets/works/collage-6.jpg" alt="Подборка работ: дневной макияж на обычных людях" width="1280" height="904" loading="lazy">
+  </div>
+  <div class="wrap">
+    <ul class="works__grid">
+      <li><img src="assets/works/work-1.jpg" alt="Макияж с яркими розовыми тенями" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-2.jpg" alt="Мягкий дневной макияж с персиковыми тенями" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-3.jpg" alt="Дымчатый макияж глаз" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-4.jpg" alt="Лёгкий макияж на каждый день" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-6.jpg" alt="Нюдовый макияж с серебристыми тенями" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-7.jpg" alt="Макияж с золотистыми тенями" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-8.jpg" alt="Естественный макияж" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-9.jpg" alt="Макияж с сиреневыми тенями" width="700" height="933" loading="lazy"></li>
+      <li><img src="assets/works/work-10.jpg" alt="Творческий макияж с жемчужинами" width="540" height="720" loading="lazy"></li>
+      <li><img src="assets/works/work-5.jpg" alt="Творческий грим в стиле арт" width="700" height="933" loading="lazy"></li>
+    </ul>
   </div>
 </section>
 
@@ -151,11 +187,19 @@
     <ol class="steps__list" data-stagger>
       <li><b>Заявка</b>Оставляете заявку на сайте и пишете, что хотите разобрать.</li>
       <li><b>Дата</b>Договариваемся о дне и времени. Точный адрес в Мурино присылаю после записи.</li>
-      <li><b>Урок</b>3-5 часов очно. Вы красите себя сами, я показываю и поправляю.</li>
+      <li><b>Урок</b>3-5 часов очно. Формат интерактивный: не лекция, а диалог. Вы отвечаете на вопросы, решаете задачи, красите себя сами и сразу видите результат.</li>
       <li><b>После</b>Уходите со своей схемой макияжа и пониманием, что покупать, а что нет.</li>
     </ol>
   </div>
-  <img class="steps__strip" src="assets/brushes-row.jpg" alt="Кисти для макияжа в ряд" width="1400" height="340" loading="lazy">
+  <div class="wrap">
+    <div class="classes">
+      <img src="assets/works/class-1.jpg" alt="Таня проводит занятие по макияжу для группы" width="1100" height="733" loading="lazy">
+      <img src="assets/works/class-2.jpg" alt="Мастер-класс по макияжу в шоуруме" width="1100" height="733" loading="lazy">
+      <img src="assets/works/class-3.jpg" alt="Косметичка и кисти на занятии" width="900" height="1350" loading="lazy">
+    </div>
+    <p class="classes__cap">С прошлых занятий и мастер-классов.</p>
+  </div>
+  <img class="steps__strip" src="assets/works/her-brushes.jpg" alt="Кисти для макияжа в чехле" width="1400" height="340" loading="lazy">
 </section>
 
 <section class="price" id="price" aria-labelledby="priceH">
@@ -169,7 +213,10 @@
       <ul class="price__inc">
         <li>Одна очная встреча на 3-5 часов, только вы и визажист.</li>
         <li>Программа под вас: что важно, то и разбираем.</li>
-        <li>Красите себя своими руками, чтобы потом повторить дома.</li>
+        <li>Всё от подбора ухода для подготовки кожи до средств для губ.</li>
+        <li>Научитесь делать макияж на бегу и чувствовать себя уверенно.</li>
+        <li>Поймёте, как собрать свою косметичку и не тратить много денег.</li>
+        <li>Кисти и косметика на занятии есть, чтобы было из чего выбрать.</li>
       </ul>
       <div class="price__place">
         <h3>Где</h3>
@@ -186,9 +233,11 @@
     <div class="faq__list">
       <details><summary>Я не собираюсь работать визажистом. Мне подойдёт?</summary><p>Да, урок как раз для этого. Мы не учим красить других и не готовим к профессии. Всё занятие про ваше лицо и вашу косметику.</p></details>
       <details><summary>Я почти не крашусь. Не будет сложно?</summary><p>Нет. Начнём с основ: подготовка кожи, тон, брови. Темп подстраивается под вас, поэтому урок и длится от 3 до 5 часов.</p></details>
-      <details><summary>Брать ли с собой свою косметику?</summary><p>Да, если хотите её разобрать. Посмотрим, что вам подходит, а что можно больше не покупать.</p></details>
+      <details><summary>Брать ли с собой свою косметику?</summary><p>Не обязательно: кисти и косметика на занятии есть, чтобы был выбор. Свою косметичку берите, если хотите её разобрать. Посмотрим, что вам подходит, а что можно больше не покупать.</p></details>
       <details><summary>Почему от 3 до 5 часов?</summary><p>Время зависит от того, сколько тем вы выбираете и сколько практики нужно, чтобы уверенно повторить всё самостоятельно.</p></details>
       <details><summary>Я из Петербурга. Это далеко?</summary><p>Урок проходит в Мурино, это рядом с Петербургом. Приехать можно из города и из области. Адрес пришлю после записи.</p></details>
+      <details><summary>Можете приехать ко мне и провести урок?</summary><p>Нет, так не получится. Для занятия нужно много инструментов: кисти и косметика на выбор, компьютер и 3D-манекен. Всё это с собой не увезти, поэтому я создала пространство, где заниматься удобно. Оно не в центре Петербурга, но урок это одна встреча, так что приехать нужно всего один раз.</p></details>
+      <details><summary>15 000 ₽ это не дорого?</summary><p>Это одна встреча на 3-5 часов только для вас, а не групповая лекция. И она быстро окупается: вы перестаёте покупать то, что не подходит, и собираете косметичку под себя, без лишних трат.</p></details>
       <details><summary>Сколько стоит?</summary><p>15 000 ₽ за урок целиком, от 3 до 5 часов. Цена не зависит от того, какие темы вы выбираете.</p></details>
     </div>
   </div>
@@ -199,11 +248,17 @@
     <div class="order__text">
       <h2 id="formH">Записаться на урок</h2>
       <p>Оставьте имя и как с вами связаться. Отвечу, предложу даты и пришлю адрес в Мурино.</p>
+      <p class="order__note">Лучше пишите, а не звоните: во время урока я не всегда могу взять трубку. Если нужен звонок, напишите об этом, я перезвоню сама. Ответ может прийти не сразу, но обязательно придёт.</p>
+      <ul class="order__links">
+        <li><a href="https://wa.me/79817388007" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://vk.com/deladevchachi" target="_blank" rel="noopener">ВКонтакте</a></li>
+        <li><a href="tel:+79817388007">+7 981 738-80-07</a><span>также МАКС</span></li>
+      </ul>
       <p class="order__price"><b>15 000 ₽</b> урок на 3-5 часов</p>
     </div>
     <form class="form" id="leadForm" novalidate>
       <label>Имя<input name="name" autocomplete="name" required></label>
-      <label>Телефон или ник в Telegram/ВК<input name="contact" autocomplete="tel" inputmode="text" required></label>
+      <label>Телефон, WhatsApp или ВК<input name="contact" autocomplete="tel" inputmode="text" required></label>
       <label>Откуда поедете
         <select name="from">
           <option>Мурино</option>
@@ -226,13 +281,15 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p class="foot__name">Таня Чернокозова</p>
+    <p class="foot__name">TeyaAsh · Таня Чернокозова</p>
     <div class="foot__row">
       <p>Урок макияжа для себя, Мурино</p>
+      <a href="https://vk.com/deladevchachi" target="_blank" rel="noopener">ВКонтакте</a>
+      <a href="tel:+79817388007">+7 981 738-80-07</a>
       <a href="#form">Записаться</a>
       <a href="privacy.html">Политика конфиденциальности</a>
     </div>
-    <p class="foot__credits">Фото: «Rose Gold Eyeshadow Palette & Brushes», geehairimages, CC BY 2.0; «Makeup, mirror, watch and purse on the table», Shixart1985, CC BY 2.0; «Cosmetics», camillaperrucci, CC0; «Makeup-brush-tips», Sarah Pflug, CC0. Все через Wikimedia Commons.</p>
+    <p class="foot__credits">Фото: «Rose Gold Eyeshadow Palette & Brushes», geehairimages, CC BY 2.0; «Makeup, mirror, watch and purse on the table», Shixart1985, CC BY 2.0; «Cosmetics», camillaperrucci, CC0. Все через Wikimedia Commons. Работы и фото с занятий: Таня Чернокозова.</p>
   </div>
 </footer>
 
