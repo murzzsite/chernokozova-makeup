@@ -275,3 +275,7 @@ ul,ol{padding:0;list-style:none}
 .order__links a:hover{border-color:var(--berry)}
 .order__links li{display:flex;align-items:center;gap:10px}
 .order__links span{font-size:15px;color:var(--mute)}
+
+.works__cap{max-width:760px;margin:clamp(28px,4vw,48px) 0 18px;color:var(--mute);font-size:17px}
+.works__cap b{color:var(--ink);font-weight:600}
+.price__place + .price__place{margin-top:20px}
