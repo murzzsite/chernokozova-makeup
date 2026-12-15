@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://murzzsite.github.io/chernokozova-makeup/sitemap.xml
+Sitemap: https://moe-lico.ru/sitemap.xml
